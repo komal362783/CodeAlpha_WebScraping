@@ -237,8 +237,8 @@ This project delivers a complete, professional web scraping and data analytics p
 
 ## 👤 Author
 
-*Your Name* — CodeAlpha Data Analytics Intern
-[LinkedIn](#) · [GitHub](#) · [Portfolio](#)
+*Komal Kumari* — CodeAlpha Data Analytics Intern
+https://www.linkedin.com/in/komal-kumari-016747373?utm_source=share_via&utm_content=profile&utm_medium=member_android · [GitHub](#) · [Portfolio](#)
 
 ## 📄 License
 
